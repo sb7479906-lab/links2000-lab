@@ -1,0 +1,626 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Links2000 Calibration & Testing Laboratory — ISO/IEC 17025 Traceable Calibration and PSV Testing Services in Lahore, Pakistan.">
+    <title>Links2000 | Calibration & Testing Laboratory (ISO/IEC 17025)</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Top Information Bar -->
+    <div class="topbar">
+        <div class="container topbar-inner">
+            <div class="topbar-contacts">
+                <a id="topEmailLink" href="mailto:info@links2000.com.pk" class="topbar-item">
+                    <svg class="icon-sm icon-teal" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 8l7.89 5.26a2 2 0 002.22 0L21 8M5 19h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z"/></svg>
+                    <span id="topEmailText">info@links2000.com.pk</span>
+                </a>
+                <span class="topbar-item">
+                    <svg class="icon-sm icon-teal" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17.657 16.657L13.414 20.9a1.998 1.998 0 01-2.827 0l-4.244-4.243a8 8 0 1111.314 0z"/><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15 11a3 3 0 11-6 0 3 3 0 016 0z"/></svg>
+                    <span id="topAddressText">141-A LDA AVENUE 1 LAHORE</span>
+                </span>
+            </div>
+            <div class="topbar-actions">
+                <span id="cloudStatusBadge" class="badge-iso">ISO/IEC 17025 Quality System</span>
+                <span class="divider">|</span>
+                <button type="button" onclick="navigateTo('admin')" class="btn-admin-link">
+                    <svg class="icon-sm" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 15v2m-6 4h12a2 2 0 002-2v-6a2 2 0 00-2-2H6a2 2 0 00-2 2v6a2 2 0 002 2zm10-10V7a4 4 0 00-8 0v4h8z"/></svg>
+                    <span id="navAdminLabel">Admin</span>
+                </button>
+            </div>
+        </div>
+    </div>
+
+    <!-- Main Sticky Header -->
+    <header class="site-header">
+        <div class="container header-inner">
+            <button type="button" onclick="navigateTo('home')" class="brand-logo">
+                <div class="logo-mark">
+                    <div class="logo-core"></div>
+                    <span class="logo-dot"></span>
+                </div>
+                <div>
+                    <span class="logo-title">Links<span>2000</span></span>
+                    <p class="logo-subtitle">Calibration & Testing Laboratory</p>
+                </div>
+            </button>
+
+            <nav class="desktop-nav" aria-label="Main Navigation">
+                <button type="button" onclick="navigateTo('home')" data-nav="home" class="nav-link active">Home</button>
+                <button type="button" onclick="navigateTo('about')" data-nav="about" class="nav-link">About Us</button>
+                <button type="button" onclick="navigateTo('services')" data-nav="services" class="nav-link">Calibration Services</button>
+                <button type="button" onclick="navigateTo('process')" data-nav="process" class="nav-link">How It Works</button>
+                <button type="button" onclick="navigateTo('verify')" data-nav="verify" class="nav-link">Verify Certificate</button>
+                <button type="button" onclick="navigateTo('contact')" data-nav="contact" class="nav-link">Contact Us</button>
+            </nav>
+
+            <div class="header-cta">
+                <button type="button" onclick="navigateTo('quote')" class="btn btn-teal">Request a Quote</button>
+                <button type="button" onclick="toggleMobileMenu()" aria-label="Toggle Menu" class="mobile-menu-btn">
+                    <svg class="icon-md" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16"/></svg>
+                </button>
+            </div>
+        </div>
+
+        <div id="mobileMenu" class="mobile-nav hidden">
+            <button type="button" onclick="navigateTo('home')">Home</button>
+            <button type="button" onclick="navigateTo('about')">About Us</button>
+            <button type="button" onclick="navigateTo('services')">Calibration Services</button>
+            <button type="button" onclick="navigateTo('process')">How It Works</button>
+            <button type="button" onclick="navigateTo('verify')">Verify Certificate</button>
+            <button type="button" onclick="navigateTo('quote')" class="mobile-highlight">Request a Quote</button>
+            <button type="button" onclick="navigateTo('contact')">Contact Us</button>
+        </div>
+    </header>
+
+    <!-- Main Viewport -->
+    <main class="main-content">
+
+        <!-- 1. HOME VIEW -->
+        <section id="page-home" class="page-view">
+            <div class="hero-section">
+                <svg class="hero-bg-ring" viewBox="0 0 400 400" fill="none">
+                    <circle cx="200" cy="200" r="180" stroke="currentColor" stroke-width="2" stroke-dasharray="12 8"/>
+                    <circle cx="200" cy="200" r="130" stroke="currentColor" stroke-width="1.5"/>
+                    <circle cx="200" cy="200" r="65" stroke="currentColor" stroke-width="3"/>
+                </svg>
+
+                <div class="container hero-grid">
+                    <div class="hero-copy">
+                        <div class="hero-pill">Calibration & PSV Testing Services • ISO/IEC 17025</div>
+                        <h1 class="hero-title">
+                            <span id="heroHeadingMain">Precision you can measure.</span>
+                            <span id="heroHeadingAccent" class="text-teal-light">Results you can trust.</span>
+                        </h1>
+                        <p id="heroDescription" class="hero-desc">
+                            Accurate, traceable calibration of your measuring instruments, with certificates ready for any audit.
+                        </p>
+
+                        <div class="hero-checks">
+                            <div class="check-item"><span class="check-badge">✓</span> Traceable to SI units</div>
+                            <div class="check-item"><span class="check-badge">✓</span> Uncertainty stated</div>
+                            <div class="check-item"><span class="check-badge">✓</span> In-lab & on-site</div>
+                        </div>
+
+                        <div class="hero-buttons">
+                            <button type="button" onclick="navigateTo('quote')" class="btn btn-teal btn-lg">Request a Quote</button>
+                            <button type="button" onclick="navigateTo('services')" class="btn btn-outline-light btn-lg">Explore Services →</button>
+                        </div>
+                    </div>
+
+                    <div class="hero-status-card">
+                        <div class="status-card-header">
+                            <div class="status-live-row">
+                                <span class="pulse-dot"></span>
+                                <span id="labStatusText" class="status-live-text">Lab Operational • Lahore</span>
+                            </div>
+                            <h3>ISO/IEC 17025 Quality System</h3>
+                        </div>
+                        <ul class="status-list">
+                            <li><span>✓</span> Audit-ready calibration certificates with full measurement uncertainty budgets.</li>
+                            <li><span>✓</span> Dedicated PSV & Relief Valve testing bench for set-pressure & seat leakage.</li>
+                            <li><span>✓</span> Mobile field calibration engineers available across Pakistan.</li>
+                        </ul>
+                        <div class="status-card-actions">
+                            <button type="button" onclick="navigateTo('verify')" class="btn btn-teal-soft">Verify Certificate</button>
+                            <a id="cardCallBtn" href="tel:+923008403161" class="btn btn-navy-dark">Call <span id="cardCallNum">0300 8403161</span></a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Home Hub Cards -->
+            <div class="container section-pad">
+                <div class="grid-4">
+                    <article onclick="navigateTo('services')" class="hub-card">
+                        <span class="hub-tag">01 • Scope</span>
+                        <h3>Calibration & PSV Services</h3>
+                        <p>View all metrology disciplines & pressure relief valve testing.</p>
+                        <span class="hub-link">Open Page →</span>
+                    </article>
+                    <article onclick="navigateTo('process')" class="hub-card">
+                        <span class="hub-tag">02 • Workflow</span>
+                        <h3>How It Works</h3>
+                        <p>Step-by-step guide from quote request to ISO certificate issuance.</p>
+                        <span class="hub-link">Open Page →</span>
+                    </article>
+                    <article onclick="navigateTo('verify')" class="hub-card">
+                        <span class="hub-tag">03 • Authenticity</span>
+                        <h3>Verify Certificate</h3>
+                        <p>Instant online verification of Links2000 calibration reports.</p>
+                        <span class="hub-link">Open Page →</span>
+                    </article>
+                    <article onclick="navigateTo('about')" class="hub-card">
+                        <span class="hub-tag">04 • Laboratory</span>
+                        <h3>About & Quality System</h3>
+                        <p>Learn about our SI traceability, reference standards & Lahore facility.</p>
+                        <span class="hub-link">Open Page →</span>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <!-- 2. ABOUT US VIEW -->
+        <section id="page-about" class="page-view hidden section-pad">
+            <div class="container stack-lg">
+                <div>
+                    <button type="button" onclick="navigateTo('home')" class="btn-back">← Back to Home</button>
+                </div>
+                <div class="card-panel grid-2-align">
+                    <div>
+                        <span class="eyebrow">About Links2000</span>
+                        <h2 class="section-heading">Metrology & Inspection Excellence in Pakistan</h2>
+                        <p id="aboutPara1" class="body-text"></p>
+                        <p id="aboutPara2" class="body-text"></p>
+                    </div>
+                    <div class="grid-2">
+                        <div class="stat-box">
+                            <p class="stat-num text-teal">100%</p>
+                            <p class="stat-label">SI Traceability</p>
+                            <p class="stat-note">Unbroken chain of calibrations to international standards.</p>
+                        </div>
+                        <div class="stat-box">
+                            <p class="stat-num">24–48h</p>
+                            <p class="stat-label">Fast Turnaround</p>
+                            <p class="stat-note">Express lab testing & digital certificate issuance.</p>
+                        </div>
+                        <div class="stat-box">
+                            <p id="statDisciplineCount" class="stat-num">7+</p>
+                            <p class="stat-label">Metrology Disciplines</p>
+                            <p class="stat-note">PSV, Pressure, Temp, Electrical, Mass, Dimensional & Torque.</p>
+                        </div>
+                        <div class="stat-box">
+                            <p class="stat-num text-teal">On-Site</p>
+                            <p class="stat-label">Mobile Field Team</p>
+                            <p class="stat-note">Zero plant downtime with at-site calibration engineers.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 3. CALIBRATION SERVICES VIEW -->
+        <section id="page-services" class="page-view hidden section-pad">
+            <div class="container stack-lg">
+                <div class="flex-between">
+                    <button type="button" onclick="navigateTo('home')" class="btn-back">← Back to Home</button>
+                    <span class="hint-pill">Click any service card to request a quote</span>
+                </div>
+
+                <div>
+                    <span class="eyebrow">Scope of Accreditation & Testing</span>
+                    <h2 class="section-heading">Our calibration services</h2>
+                </div>
+
+                <!-- Featured PSV Card -->
+                <div onclick="selectServiceForQuote(siteData.psvTitle)" class="psv-featured-card">
+                    <div class="psv-left">
+                        <div class="psv-icon-box">
+                            <svg class="icon-lg icon-teal" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 6V4m0 2a2 2 0 100 4m0-4a2 2 0 110 4m-6 8a2 2 0 100-4m0 4a2 2 0 110-4m0 4v2m0-6V4m6 6v10m6-2a2 2 0 100-4m0 4a2 2 0 110-4m0 4v2m0-6V4"/></svg>
+                        </div>
+                        <div>
+                            <div class="psv-title-row">
+                                <h3 id="psvServiceTitle"></h3>
+                                <span class="badge-featured">Featured Service</span>
+                            </div>
+                            <p id="psvServiceDesc" class="psv-desc"></p>
+                        </div>
+                    </div>
+                    <span class="btn btn-navy">Select & Get Quote →</span>
+                </div>
+
+                <div id="servicesGrid" class="grid-3"></div>
+            </div>
+        </section>
+
+        <!-- 4. HOW IT WORKS VIEW -->
+        <section id="page-process" class="page-view hidden section-pad">
+            <div class="container stack-lg">
+                <div>
+                    <button type="button" onclick="navigateTo('home')" class="btn-back">← Back to Home</button>
+                </div>
+                <div class="card-panel">
+                    <span class="eyebrow">Simple 4-Step Process</span>
+                    <h2 class="section-heading mb-lg">How it works</h2>
+                    <div class="grid-4">
+                        <div class="step-card">
+                            <span class="step-num">01</span>
+                            <h3>Request a quote</h3>
+                            <p>Submit your instrument list online or via WhatsApp for an instant quotation.</p>
+                        </div>
+                        <div class="step-card">
+                            <span class="step-num">02</span>
+                            <h3>Send instruments or book a site visit</h3>
+                            <p>Deliver to our Lahore lab or schedule an on-site engineer visit.</p>
+                        </div>
+                        <div class="step-card">
+                            <span class="step-num">03</span>
+                            <h3>Calibration against reference standards</h3>
+                            <p>Precision testing traceable to SI units with controlled environmental monitoring.</p>
+                        </div>
+                        <div class="step-card">
+                            <span class="step-num">04</span>
+                            <h3>Certificate issued with results</h3>
+                            <p>Audit-ready certificate issued with measured values and uncertainty statement.</p>
+                        </div>
+                    </div>
+                    <div class="step-footer">
+                        <button type="button" onclick="navigateTo('quote')" class="btn btn-teal">Start Step 01: Request a Quote →</button>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 5. VERIFY CERTIFICATE VIEW -->
+        <section id="page-verify" class="page-view hidden section-pad">
+            <div class="container-sm stack-lg">
+                <div>
+                    <button type="button" onclick="navigateTo('home')" class="btn-back">← Back to Home</button>
+                </div>
+                <div class="card-panel">
+                    <span class="eyebrow">ISO/IEC 17025 Digital Registry</span>
+                    <h2 class="section-heading">Verify Calibration Certificate</h2>
+                    <p class="sub-note">Enter the Certificate ID printed on your Links2000 calibration certificate to check validity.</p>
+                    <div class="verify-bar">
+                        <input type="text" id="certInput" placeholder="Enter Certificate ID" class="form-input uppercase">
+                        <button type="button" onclick="verifyCertificate()" class="btn btn-teal">Verify</button>
+                    </div>
+                    <div id="certResult" class="cert-result hidden"></div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 6. REQUEST A QUOTE VIEW -->
+        <section id="page-quote" class="page-view hidden section-pad">
+            <div class="container-md stack-lg">
+                <div>
+                    <button type="button" onclick="navigateTo('home')" class="btn-back">← Back to Home</button>
+                </div>
+                <div class="form-card">
+                    <div class="form-card-header">
+                        <div>
+                            <h2>Request Your Calibration Quote</h2>
+                            <p>Inquiries save directly to our lab portal & dispatch via WhatsApp or Email.</p>
+                        </div>
+                        <span class="badge-live">Live Sync</span>
+                    </div>
+                    <form id="quoteForm" class="form-body">
+                        <div class="grid-2">
+                            <div class="form-group">
+                                <label for="qName">Your Name *</label>
+                                <input type="text" id="qName" required placeholder="Full Name" class="form-input">
+                            </div>
+                            <div class="form-group">
+                                <label for="qCompany">Company / Plant Name *</label>
+                                <input type="text" id="qCompany" required placeholder="Company Name" class="form-input">
+                            </div>
+                            <div class="form-group">
+                                <label for="qPhone">Phone / WhatsApp *</label>
+                                <input type="tel" id="qPhone" required placeholder="Contact Number" class="form-input">
+                            </div>
+                            <div class="form-group">
+                                <label for="qService">Service Category</label>
+                                <select id="qService" class="form-input"></select>
+                            </div>
+                        </div>
+
+                        <div class="grid-2">
+                            <div class="form-group">
+                                <label for="qLocation">Service Location</label>
+                                <select id="qLocation" class="form-input">
+                                    <option value="In-Lab">In-Lab (Lahore Facility)</option>
+                                    <option value="On-Site">On-Site Calibration at Customer Plant</option>
+                                </select>
+                            </div>
+                            <div class="form-group">
+                                <label for="qQty">Estimated Quantity</label>
+                                <input type="text" id="qQty" placeholder="Instrument Count / Types" class="form-input">
+                            </div>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="qNotes">Additional Specifications / Ranges</label>
+                            <textarea id="qNotes" rows="3" placeholder="Mention ranges, accuracy requirements, or audit schedule..." class="form-input"></textarea>
+                        </div>
+
+                        <div id="quoteToast" class="toast-success hidden"></div>
+
+                        <div class="form-actions">
+                            <button type="button" onclick="handleQuoteSubmit('whatsapp')" class="btn btn-whatsapp flex-1">Submit & Send via WhatsApp</button>
+                            <button type="button" onclick="handleQuoteSubmit('email')" class="btn btn-navy flex-1">Submit & Send via Email</button>
+                            <button type="button" onclick="handleQuoteSubmit('portal')" class="btn btn-teal">Save to Portal</button>
+                        </div>
+                    </form>
+                </div>
+            </div>
+        </section>
+
+        <!-- 7. CONTACT US VIEW -->
+        <section id="page-contact" class="page-view hidden section-pad">
+            <div class="container-lg stack-lg">
+                <div>
+                    <button type="button" onclick="navigateTo('home')" class="btn-back">← Back to Home</button>
+                </div>
+                <div class="card-panel stack-md">
+                    <div>
+                        <span class="eyebrow">Get In Touch</span>
+                        <h2 class="section-heading">Contact Links2000 Laboratory</h2>
+                    </div>
+                    <div class="grid-3">
+                        <div class="stat-box">
+                            <p class="eyebrow">Laboratory Address</p>
+                            <p id="contactPageAddress" class="contact-val"></p>
+                        </div>
+                        <div class="stat-box">
+                            <p class="eyebrow">Phone & WhatsApp</p>
+                            <p id="contactPagePhone" class="contact-val"></p>
+                        </div>
+                        <div class="stat-box">
+                            <p class="eyebrow">Official Email</p>
+                            <p id="contactPageEmail" class="contact-val"></p>
+                        </div>
+                    </div>
+                    <div class="map-frame">
+                        <iframe title="Links2000 Location Map" loading="lazy" referrerpolicy="no-referrer-when-downgrade" src="https://www.google.com/maps?q=LDA+Avenue+1+Lahore&output=embed"></iframe>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 8. ADMIN PANEL VIEW -->
+        <section id="page-admin" class="page-view hidden section-pad">
+            <div class="container-lg stack-lg">
+                <div>
+                    <button type="button" onclick="navigateTo('home')" class="btn-back">← Back to Home</button>
+                </div>
+
+                <!-- Clean Login Gate (No Email or PIN Shown) -->
+                <div id="adminLoginBox" class="login-card">
+                    <div class="login-header">
+                        <div class="login-icon">
+                            <svg class="icon-md" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 15v2m-6 4h12a2 2 0 002-2v-6a2 2 0 00-2-2H6a2 2 0 00-2 2v6a2 2 0 002 2zm10-10V7a4 4 0 00-8 0v4h8z"/></svg>
+                        </div>
+                        <div>
+                            <h2>Administrator Login</h2>
+                            <p>Authorized personnel only</p>
+                        </div>
+                    </div>
+
+                    <button type="button" onclick="signInWithGoogleFirebase()" class="btn-google">
+                        <svg class="icon-md" viewBox="0 0 24 24"><path fill="#EA4335" d="M12 5c1.6 0 3 .6 4.1 1.7l3.1-3.1C17.3 1.7 14.8 1 12 1 7.4 1 3.5 3.6 1.6 7.4l3.7 2.8C6.2 7.2 8.9 5 12 5z"/><path fill="#4285F4" d="M23.5 12.3c0-.8-.1-1.7-.2-2.5H12v4.8h6.5c-.3 1.5-1.1 2.8-2.4 3.6l3.7 2.9c2.2-2 3.7-5 3.7-8.8z"/><path fill="#FBBC05" d="M5.3 14.8c-.2-.8-.4-1.6-.4-2.5s.2-1.7.4-2.5L1.6 7C.6 9 0 11.2 0 13.5s.6 4.5 1.6 6.5l3.7-2.8z"/><path fill="#34A853" d="M12 24c3.2 0 6-1.1 8-3l-3.7-2.9c-1.1.7-2.5 1.2-4.3 1.2-3.1 0-5.8-2.1-6.7-5l-3.7 2.8C3.5 21.1 7.4 24 12 24z"/></svg>
+                        Sign in with Google
+                    </button>
+
+                    <div class="auth-divider"><span>Or Credential Sign-In</span></div>
+
+                    <form onsubmit="authenticateLocalFallback(event)" class="stack-sm">
+                        <div class="form-group">
+                            <label for="adminEmailInput">Admin Email</label>
+                            <input type="email" id="adminEmailInput" required placeholder="Enter admin email" autocomplete="username" class="form-input">
+                        </div>
+                        <div class="form-group">
+                            <label for="adminPinInput">Security PIN</label>
+                            <input type="password" id="adminPinInput" required placeholder="Enter security PIN" autocomplete="current-password" class="form-input">
+                        </div>
+                        <button type="submit" class="btn btn-navy w-full">Unlock Dashboard</button>
+                    </form>
+                    <p id="adminLoginError" class="alert-error hidden"></p>
+                </div>
+
+                <!-- Unlocked Admin Dashboard -->
+                <div id="adminDashboardBox" class="dashboard-card hidden">
+                    <div class="dashboard-topbar">
+                        <div class="dashboard-title">
+                            <span class="badge-admin">ADMIN</span>
+                            <div>
+                                <h3>Links2000 Control Panel</h3>
+                                <p>Session Active</p>
+                            </div>
+                        </div>
+                        <button type="button" onclick="logoutAdmin()" class="btn btn-danger">Sign Out & Lock</button>
+                    </div>
+
+                    <div class="admin-tabs-bar">
+                        <button type="button" onclick="switchAdminTab('tabGeneral')" id="btn-tabGeneral" class="admin-tab active">1. General & About</button>
+                        <button type="button" onclick="switchAdminTab('tabServices')" id="btn-tabServices" class="admin-tab">2. Services & PSV</button>
+                        <button type="button" onclick="switchAdminTab('tabCertificates')" id="btn-tabCertificates" class="admin-tab">3. Certificates</button>
+                        <button type="button" onclick="switchAdminTab('tabQuotes')" id="btn-tabQuotes" class="admin-tab">4. Quote Inbox (<span id="quoteCountBadge">0</span>)</button>
+                        <button type="button" onclick="switchAdminTab('tabSecurity')" id="btn-tabSecurity" class="admin-tab">5. PIN & Cloud Settings</button>
+                    </div>
+
+                    <div class="dashboard-body">
+                        <!-- TAB 1 -->
+                        <div id="tabGeneral" class="admin-panel-section stack-md">
+                            <div class="grid-2">
+                                <div class="form-group">
+                                    <label>Phone Display</label>
+                                    <input type="text" id="admPhoneDisplay" class="form-input">
+                                </div>
+                                <div class="form-group">
+                                    <label>WhatsApp Number (Country code + number)</label>
+                                    <input type="text" id="admWaNumber" class="form-input">
+                                </div>
+                                <div class="form-group">
+                                    <label>Official Email</label>
+                                    <input type="email" id="admEmail" class="form-input">
+                                </div>
+                                <div class="form-group">
+                                    <label>Lab Status Badge</label>
+                                    <input type="text" id="admLabStatus" class="form-input">
+                                </div>
+                                <div class="form-group col-span-2">
+                                    <label>Lab Address</label>
+                                    <input type="text" id="admAddress" class="form-input">
+                                </div>
+                                <div class="form-group">
+                                    <label>Hero Main Title</label>
+                                    <input type="text" id="admHeroMain" class="form-input">
+                                </div>
+                                <div class="form-group">
+                                    <label>Hero Accent Title</label>
+                                    <input type="text" id="admHeroAccent" class="form-input">
+                                </div>
+                                <div class="form-group col-span-2">
+                                    <label>Hero Sub-Description</label>
+                                    <textarea id="admHeroDesc" rows="2" class="form-input"></textarea>
+                                </div>
+                                <div class="form-group col-span-2">
+                                    <label>About Us Paragraph 1</label>
+                                    <textarea id="admAbout1" rows="2" class="form-input"></textarea>
+                                </div>
+                                <div class="form-group col-span-2">
+                                    <label>About Us Paragraph 2</label>
+                                    <textarea id="admAbout2" rows="2" class="form-input"></textarea>
+                                </div>
+                            </div>
+                            <div>
+                                <button type="button" onclick="saveGeneralSettings()" class="btn btn-teal">Save & Sync All Settings</button>
+                            </div>
+                        </div>
+
+                        <!-- TAB 2 -->
+                        <div id="tabServices" class="admin-panel-section hidden stack-md">
+                            <div class="sub-box-teal stack-sm">
+                                <h4 class="sub-heading">Featured PSV Service</h4>
+                                <div class="grid-2">
+                                    <input type="text" id="admPsvTitle" class="form-input">
+                                    <input type="text" id="admPsvDesc" class="form-input">
+                                </div>
+                                <div>
+                                    <button type="button" onclick="savePsvSettings()" class="btn btn-navy">Update PSV Card</button>
+                                </div>
+                            </div>
+
+                            <div class="sub-box stack-sm">
+                                <h4 class="sub-heading">Add New Service Discipline</h4>
+                                <div class="grid-3">
+                                    <input type="text" id="newSrvTitle" placeholder="Service Title" class="form-input">
+                                    <input type="text" id="newSrvDesc" placeholder="Instruments" class="form-input">
+                                    <input type="text" id="newSrvScope" placeholder="Range / Scope" class="form-input">
+                                </div>
+                                <div>
+                                    <button type="button" onclick="addNewService()" class="btn btn-teal">+ Add Service</button>
+                                </div>
+                            </div>
+                            <div id="adminServicesList" class="stack-sm"></div>
+                        </div>
+
+                        <!-- TAB 3 -->
+                        <div id="tabCertificates" class="admin-panel-section hidden stack-md">
+                            <div class="sub-box stack-sm">
+                                <h4 class="sub-heading">Add Verified Certificate</h4>
+                                <div class="grid-5">
+                                    <input type="text" id="newCertId" placeholder="Certificate ID" class="form-input uppercase">
+                                    <input type="text" id="newCertClient" placeholder="Client Company" class="form-input">
+                                    <input type="text" id="newCertInst" placeholder="Instrument" class="form-input">
+                                    <input type="text" id="newCertDate" placeholder="Calibration Date" class="form-input">
+                                    <input type="text" id="newCertDue" placeholder="Due Date" class="form-input">
+                                </div>
+                                <div>
+                                    <button type="button" onclick="addCertificate()" class="btn btn-teal">+ Publish Certificate</button>
+                                </div>
+                            </div>
+                            <div id="adminCertList" class="stack-sm"></div>
+                        </div>
+
+                        <!-- TAB 4 -->
+                        <div id="tabQuotes" class="admin-panel-section hidden stack-sm">
+                            <div class="flex-between">
+                                <h4 class="sub-heading">Customer Quote Inquiries</h4>
+                                <button type="button" onclick="clearAllQuotes()" class="btn-text-danger">Clear All</button>
+                            </div>
+                            <div id="adminQuotesList" class="stack-sm"></div>
+                        </div>
+
+                        <!-- TAB 5: PIN CHANGE & CLOUD CONFIG -->
+                        <div id="tabSecurity" class="admin-panel-section hidden stack-md">
+                            <div class="sub-box max-w-md stack-sm">
+                                <div>
+                                    <h4 class="sub-heading">Change Admin Security PIN</h4>
+                                    <p class="sub-note">Update your credential login PIN (minimum 4 characters).</p>
+                                </div>
+                                <div class="grid-2">
+                                    <div class="form-group">
+                                        <label>Current PIN</label>
+                                        <input type="password" id="currentPinInput" placeholder="Current PIN" class="form-input">
+                                    </div>
+                                    <div class="form-group">
+                                        <label>New PIN</label>
+                                        <input type="password" id="newPinInput" placeholder="New PIN" class="form-input">
+                                    </div>
+                                    <div class="form-group col-span-2">
+                                        <label>Confirm New PIN</label>
+                                        <input type="password" id="confirmPinInput" placeholder="Re-enter New PIN" class="form-input">
+                                    </div>
+                                </div>
+                                <p id="pinChangeFeedback" class="hidden"></p>
+                                <div>
+                                    <button type="button" onclick="changeAdminPin()" class="btn btn-navy">Update Security PIN</button>
+                                </div>
+                            </div>
+
+                            <div class="sub-box-sky stack-sm">
+                                <h4 class="sub-heading">Firebase Real-Time Cloud Configuration</h4>
+                                <p class="sub-note">Paste your Firebase Web App JSON config below to sync all settings, PIN, certificates & quotes across devices.</p>
+                                <textarea id="firebaseConfigInput" rows="5" placeholder='{"apiKey": "...", "authDomain": "...", "projectId": "...", "storageBucket": "...", "messagingSenderId": "...", "appId": "..."}' class="form-input font-mono"></textarea>
+                                <div class="btn-row">
+                                    <button type="button" onclick="saveFirebaseConfig()" class="btn btn-teal">Connect Firebase Cloud</button>
+                                    <button type="button" onclick="factoryResetSite()" class="btn btn-danger">Reset Default Data</button>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- Persistent Compact Footer -->
+    <footer class="site-footer">
+        <div class="container footer-inner">
+            <span id="footerCopyText">© 2026 Links2000 Calibration & Testing Laboratory • 141-A LDA Avenue 1, Lahore</span>
+            <div class="footer-links">
+                <button type="button" onclick="navigateTo('home')">Home</button>
+                <button type="button" onclick="navigateTo('services')">Services</button>
+                <button type="button" onclick="navigateTo('verify')">Verify</button>
+                <button type="button" onclick="navigateTo('admin')" class="footer-admin">Admin</button>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Floating WhatsApp Button -->
+    <a id="floatingWaBtn" href="https://wa.me/923008403161" target="_blank" rel="noopener noreferrer" class="whatsapp-float">
+        <svg class="icon-md" fill="currentColor" viewBox="0 0 24 24"><path d="M12.031 6.172c-3.181 0-5.767 2.586-5.768 5.766-.001 1.298.38 2.27 1.019 3.287l-.582 2.128 2.182-.573c.978.58 1.911.928 3.145.929 3.178 0 5.767-2.587 5.768-5.766.001-3.187-2.575-5.77-5.764-5.771zm3.392 8.244c-.144.405-.837.774-1.17.824-.299.045-.677.063-1.092-.069-.252-.08-.575-.187-.988-.365-1.739-.751-2.874-2.502-2.961-2.617-.087-.116-.708-.94-.708-1.793s.448-1.273.607-1.446c.159-.173.346-.217.462-.217l.332.006c.106.005.249-.04.39.298.144.347.491 1.2.534 1.287.043.087.072.188.014.304-.058.116-.087.188-.173.289l-.26.304c-.087.086-.177.18-.076.354.101.174.449.741.964 1.201.662.591 1.221.774 1.394.86s.274.072.376-.043c.101-.116.433-.506.549-.68.116-.173.231-.145.39-.087s1.011.477 1.184.564.289.13.332.202c.045.072.045.419-.1.824z"/></svg>
+        <span>WhatsApp Lab</span>
+    </a>
+
+    <!-- Firebase SDKs (Optional Cloud Sync) -->
+    <script src="https://www.gstatic.com/firebasejs/10.12.2/firebase-app-compat.js"></script>
+    <script src="https://www.gstatic.com/firebasejs/10.12.2/firebase-auth-compat.js"></script>
+    <script src="https://www.gstatic.com/firebasejs/10.12.2/firebase-firestore-compat.js"></script>
+    <script src="app.js"></script>
+</body>
+</html>
